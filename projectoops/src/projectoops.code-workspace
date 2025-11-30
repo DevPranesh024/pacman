@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "projectoops",
+			"path": ".."
+		},
+		{
+			"name": "assets",
+			"path": "../../../../Downloads/pacman/pacman/assets"
+		}
+	],
+	"settings": {}
+}
